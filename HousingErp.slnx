@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HousingErp.App/HousingErp.App.csproj" />
+    <Project Path="src/HousingErp.Core/HousingErp.Core.csproj" />
+    <Project Path="src/HousingErp.DbSetup/HousingErp.DbSetup.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HousingErp.Tests/HousingErp.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationDefaultFont>Meiryo UI, 9pt</ApplicationDefaultFont>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyTitle>住宅総合販売基幹システム</AssemblyTitle>
+    <Product>住宅総合販売基幹システム</Product>
+    <Company>サンプル住宅販売株式会社</Company>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <!-- 画面はどれも一覧と入力ダイアログの組み合わせで作るため、
+       共通の基底クラスをすべての画面から using 無しで使えるようにしておく。 -->
+  <ItemGroup>
+    <Using Include="HousingErp.App.Forms" />
+    <Using Include="HousingErp.Core.Models" />
+    <Using Include="HousingErp.Core.Services" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HousingErp.Core\HousingErp.Core.csproj" />
+  </ItemGroup>
+
+</Project>
